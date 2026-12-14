@@ -7,8 +7,8 @@ Agents IA · RAG · Data Engineering · Digitalisation des services publics
 
 Je conçois des systèmes d'IA **sécurisés, souverains et orientés citoyen** pour moderniser l'administration et les services financiers marocains.
 
-> 🎯 **À la recherche d'un stage PFE de 6 mois à partir de février 2027**, idéalement dans la digitalisation des services publics, la data ou l'IA appliquée.
-> 📍 Casablanca, Maroc · 🇲🇦 Arabe (natif) · 🇫🇷 Français (C1) · 🇬🇧 English (B2)
+> **À la recherche d'un stage PFE de 6 mois à partir de février 2027**, idéalement dans la digitalisation des services publics, la data ou l'IA appliquée.
+> Casablanca, Maroc · 🇲🇦 Arabe (natif) · 🇫🇷 Français (C1) · 🇬🇧 English (B2)
 
 ---
 
