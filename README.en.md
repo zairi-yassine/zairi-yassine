@@ -51,4 +51,4 @@ An Azure platform that turns 12 Bank Al-Maghrib PDF reports and a 65,000-row CSV
 
 ## Contact
 
-📧 [yassinezairi242@gmail.com](mailto:yassinezairi242@gmail.com) · 💻 [github.com/zairi-yassine](https://github.com/zairi-yassine)
+📧 [yassinezairi242@gmail.com](mailto:yassinezairi242@gmail.com) · 💻 [github.com/zairi-yassine](https://github.com/zairi-yassine) · 🔗 [LinkedIn](https://linkedin.com/in/yassine-zairi-4a87771ba)
