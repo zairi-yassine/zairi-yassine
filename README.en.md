@@ -8,7 +8,7 @@ AI agents · RAG · Data engineering · Digitalisation of public services
 I build **secure, sovereign, citizen-oriented AI systems** to help modernise Moroccan administration and financial services.
 
 > 🎯 **Looking for a 6-month final-year internship (stage PFE) from February 2027**, ideally in public-service digitalisation, data, or applied AI.
-> 📍 Casablanca, Morocco · 🇲🇦 Arabic (native) · 🇫🇷 French (C1) · 🇬🇧 English (B2)
+> 📍 Casablanca, Morocco · 🇲🇦 Arabic (native) · 🇫🇷 French (B2) · 🇬🇧 English (B2)
 
 ---
 
@@ -26,10 +26,18 @@ An Azure platform that turns 12 Bank Al-Maghrib PDF reports and a 65,000-row CSV
 - Text-to-SQL agent (LangGraph) with a **SQL Guard** that blocks unauthorised DML/DDL queries
 - Docker, Azure Container Apps, FastAPI, Next.js
 
-## Currently building
+### [FraudLens — Real-time fraud detection](https://github.com/zairi-yassine/FraudLens)
+An end-to-end Big Data platform that detects fraudulent transactions in real time and visualises them in business dashboards.
+- Kafka + Debezium CDC ingestion, Spark processing (batch and Structured Streaming), Delta Lake on MinIO
+- Airflow orchestration (Bronze → Silver → Gold), Random Forest / GBT models tracked in MLflow
+- Streaming scoring into PostgreSQL, Grafana (real-time) and Superset (analytics) dashboards
+- My contribution: architecture, orchestration, dashboards, real-time scoring and final integration — the ingestion lot was built by a teammate
 
-- **[FraudLens](https://github.com/zairi-yassine/FraudLens)** — a real-time Big Data fraud-detection platform: Kafka, Spark, Delta Lake, Lambda / medallion architecture.
-- **[Reviewly](https://github.com/zairi-yassine/Reviewly)** — an LLM-agent-assisted code-review platform (LangGraph, FastAPI, Next.js).
+### [Reviewly — AI-agent-assisted code review](https://github.com/zairi-yassine/Reviewly)
+A collaborative platform that automatically reviews GitHub pull requests and publishes its remarks directly on the relevant code lines.
+- Bandit / Semgrep static analysis combined with **4 parallel LangGraph LLM agents**: Security, Quality, Performance, Tests
+- Remarks aggregated and deduplicated, published as PR comments and in a Next.js web report
+- Full flow verified on a test PR: 10 comments published on the relevant lines · 116 backend tests
 
 ## Experience
 
@@ -39,8 +47,9 @@ An Azure platform that turns 12 Bank Al-Maghrib PDF reports and a 65,000-row CSV
 ## Skills
 
 - **Languages**: Python, SQL (T-SQL), TypeScript, JavaScript
-- **AI & LLMs**: LangGraph, LangChain, RAG (ChromaDB), ReAct, Text-to-SQL, prompt engineering, Ollama, OpenAI API
-- **Data engineering**: dbt, ELT, star schema, Apache Spark, Kafka, Delta Lake, pandas
+- **AI & LLMs**: LangGraph, LangChain, RAG (ChromaDB), ReAct, multi-LLM agents, Text-to-SQL, prompt engineering, Ollama, OpenAI API
+- **Data engineering**: Apache Spark, Kafka, Debezium CDC, Delta Lake, Airflow, dbt, ELT, star schema, pandas
+- **ML & visualisation**: scikit-learn, MLflow, Grafana, Superset
 - **Cloud & DevOps**: Microsoft Azure (Container Apps, ADLS Gen2, Azure SQL), Docker, Git, GitHub Actions
 - **Backend & frontend**: FastAPI, Django, Next.js, React, Tailwind CSS, MySQL, SQLite, PostgreSQL
 
