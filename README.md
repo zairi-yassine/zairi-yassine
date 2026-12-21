@@ -1,57 +1,58 @@
 # Yassine Zairi
 
-[🇫🇷 Français](README.md) · [🇬🇧 English](README.en.md)
+[Français](README.md) · [English](README.en.md)
 
 **Élève ingénieur Data & IA — EMSI Casablanca**
-Agents IA · RAG · Data Engineering · Digitalisation des services publics
 
-Je conçois des systèmes d'IA **sécurisés, souverains et orientés citoyen** pour moderniser l'administration et les services financiers marocains.
+Je construis des systèmes d'IA qui servent à quelque chose de précis : aider un citoyen à comprendre une démarche, poser une question à des données financières sans écrire de SQL, repérer une transaction frauduleuse au moment où elle passe. Le fil rouge, c'est le Maroc. Ses administrations, ses banques, ses services publics — et l'idée qu'on peut les rendre plus simples sans brader la confidentialité des données.
 
-> 🎯 **À la recherche d'un stage PFE de 6 mois à partir de février 2027**, idéalement dans la digitalisation des services publics, la data ou l'IA appliquée.
-> 📍 Casablanca, Maroc · 🇲🇦 Arabe (natif) · 🇫🇷 Français (B2) · 🇬🇧 English (B2)
+À partir de février 2027, je prépare un stage PFE de six mois. La direction est claire : la digitalisation des services publics, avec une IA sécurisée, souveraine et pensée pour le citoyen.
+
+Casablanca, Maroc · Arabe (natif) · Français courant (B2, TCF) · English (B2)
 
 ---
 
-## Projets phares
+## Projets
 
 ### [MAA — Morocco Administrative Agent](https://github.com/zairi-yassine/AdminIA)
-Agent IA conversationnel (pattern ReAct) qui guide les citoyens marocains dans leurs démarches administratives (SARL, CNSS, OMPIC…) et génère un plan d'action PDF personnalisé.
-- RAG sur 27 documents officiels (ChromaDB) pour limiter les hallucinations
-- Architecture LLM-agnostique : OpenAI, Groq ou **Ollama 100 % local** pour la confidentialité des données citoyennes
-- Python, Chainlit + React · **95 tests unitaires**
+
+Un agent conversationnel qui guide les citoyens marocains dans leurs démarches administratives — création de SARL, CNSS, OMPIC — et leur remet un plan d'action PDF personnalisé. Derrière, un pattern ReAct et un RAG branché sur 27 documents officiels (ChromaDB), pour que les réponses s'appuient sur des textes réels plutôt que sur l'imagination du modèle. L'architecture est LLM-agnostique : OpenAI, Groq, ou Ollama en 100 % local quand les données citoyennes ne doivent pas quitter la machine.
+
+Python, Chainlit, React · 95 tests unitaires
 
 ### [BAM Financial Analytics & Text-to-SQL](https://github.com/zairi-yassine/bam-finance-ai)
-Plateforme Azure qui transforme 12 rapports PDF de Bank Al-Maghrib et un CSV de 65 000 lignes en un agent IA interrogeable en langage naturel.
-- Pipeline ELT (dbt), Star Schema hybride optimisé pour la génération SQL par les LLMs
-- Agent Text-to-SQL (LangGraph) avec **SQL Guard** bloquant les requêtes DML/DDL non autorisées
-- Docker, Azure Container Apps, FastAPI, Next.js
+
+Douze rapports PDF de Bank Al-Maghrib et un CSV de 65 000 lignes, transformés en un agent qu'on interroge en langage naturel. Le travail de fond est dans les données : un pipeline ELT sous dbt, un star schema hybride pensé pour que le LLM génère du SQL juste. Et parce qu'un modèle ne doit pas avoir les clés de la base, un SQL Guard bloque toute requête DML ou DDL non autorisée.
+
+Azure, dbt, LangGraph, FastAPI, Next.js, Docker
 
 ### [FraudLens — Détection de fraude en temps réel](https://github.com/zairi-yassine/FraudLens)
-Plateforme Big Data de bout en bout qui détecte les transactions frauduleuses en temps réel et les visualise dans des tableaux de bord métier.
-- Ingestion Kafka + Debezium CDC, traitement Spark (batch et Structured Streaming), Delta Lake sur MinIO
-- Orchestration Airflow (Bronze → Silver → Gold), modèles Random Forest / GBT suivis dans MLflow
-- Scoring en streaming vers PostgreSQL, dashboards Grafana (temps réel) et Superset (analyse)
-- Ma contribution : architecture, orchestration, dashboards, scoring temps réel et intégration finale — le lot ingestion a été réalisé par un coéquipier
+
+Une plateforme Big Data complète, de l'ingestion au tableau de bord. Kafka et Debezium CDC font entrer les transactions et les clients ; Spark les nettoie en Bronze, Silver puis Gold dans Delta Lake sur MinIO, orchestré par Airflow. Les modèles Random Forest et GBT sont suivis dans MLflow, et le meilleur score chaque transaction en streaming vers PostgreSQL, que Grafana affiche en temps réel pendant que Superset raconte l'histoire en différé.
+
+[Architecture interactive](https://zairi-yassine.github.io/FraudLens/architecture-archify.html) — le schéma complet, à ouvrir dans le navigateur.
+
+Ma part du projet : l'architecture, l'orchestration, les dashboards, le scoring temps réel et l'intégration finale. Le lot ingestion a été réalisé par un coéquipier.
 
 ### [Reviewly — Revue de code assistée par agents IA](https://github.com/zairi-yassine/Reviewly)
-Plateforme collaborative qui relit automatiquement les pull requests GitHub et publie ses remarques directement sur les lignes de code concernées.
-- Analyse statique Bandit / Semgrep combinée à **4 agents LLM LangGraph en parallèle** : Sécurité, Qualité, Performance, Tests
-- Remarques agrégées et dédupliquées, publiées en commentaires sur la PR et dans un rapport web Next.js
-- Flux complet vérifié sur une PR de test : 10 commentaires publiés sur les lignes concernées · 116 tests backend
+
+Un projet collaboratif qui relit les pull requests GitHub et publie ses remarques directement sur les lignes de code concernées. L'analyse statique (Bandit, Semgrep) travaille aux côtés de quatre agents LLM LangGraph en parallèle — Sécurité, Qualité, Performance, Tests. Les remarques sont agrégées, dédupliquées, puis publiées en commentaires sur la PR et dans un rapport web Next.js.
+
+Le flux complet a été vérifié sur une PR de test : 10 commentaires publiés sur les bonnes lignes, 116 tests backend. Les agents et l'interface sont en cours de finalisation dans une PR ouverte ; je préfère le dire plutôt que de le maquiller.
 
 ## Expérience
 
-- **Stagiaire développeur web full-stack — Banque Centrale Populaire (BCP)**, Casablanca (juil.–août 2025)
-  Développement de [BankIT-Track](https://github.com/zairi-yassine/BankIT-Track), application de gestion des incidents IT pour 4 profils utilisateurs (Django, MySQL), avec tableaux de bord, alertes automatiques J-30 et reporting.
+**Stagiaire développeur web full-stack — Banque Centrale Populaire (BCP)**, Casablanca, juillet–août 2025.
+J'y ai développé [BankIT-Track](https://github.com/zairi-yassine/BankIT-Track), une application de gestion des incidents IT pour quatre profils utilisateurs (Django, MySQL) : tableaux de bord par rôle, alertes automatiques à J-30, reporting.
 
 ## Compétences
 
 - **Langages** : Python, SQL (T-SQL), TypeScript, JavaScript
-- **IA & LLM** : LangGraph, LangChain, RAG (ChromaDB), ReAct, agents multi-LLM, Text-to-SQL, Prompt Engineering, Ollama, OpenAI API
-- **Data Engineering** : Apache Spark, Kafka, Debezium CDC, Delta Lake, Airflow, dbt, ELT, Star Schema, pandas
+- **IA & LLM** : LangGraph, LangChain, RAG (ChromaDB), ReAct, agents multi-LLM, Text-to-SQL, Ollama, OpenAI API
+- **Data Engineering** : Apache Spark, Kafka, Debezium CDC, Delta Lake, Airflow, dbt, ELT, star schema, pandas
 - **ML & visualisation** : scikit-learn, MLflow, Grafana, Superset
 - **Cloud & DevOps** : Microsoft Azure (Container Apps, ADLS Gen2, Azure SQL), Docker, Git, GitHub Actions
-- **Backend & Frontend** : FastAPI, Django, Next.js, React, Tailwind CSS, MySQL, SQLite, PostgreSQL
+- **Backend & Frontend** : FastAPI, Django, Next.js, React, Tailwind CSS, PostgreSQL, MySQL, SQLite
 
 ## Formation
 
@@ -60,4 +61,4 @@ Plateforme collaborative qui relit automatiquement les pull requests GitHub et p
 
 ## Contact
 
-📧 [yassinezairi242@gmail.com](mailto:yassinezairi242@gmail.com) · 💻 [github.com/zairi-yassine](https://github.com/zairi-yassine) · 🔗 [LinkedIn](https://linkedin.com/in/yassine-zairi-4a87771ba)
+[yassinezairi242@gmail.com](mailto:yassinezairi242@gmail.com) · [GitHub](https://github.com/zairi-yassine) · [LinkedIn](https://linkedin.com/in/yassine-zairi-4a87771ba)
