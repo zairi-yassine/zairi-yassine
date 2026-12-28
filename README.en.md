@@ -75,7 +75,14 @@ Another project: [gestion-locative](https://github.com/zairi-yassine/gestion-loc
   </picture>
 </p>
 
-Also, with no icon in skill-icons: SQL (T-SQL), LangGraph, LangChain, RAG (ChromaDB), ReAct, Text-to-SQL, Ollama, Apache Spark, Debezium CDC, Delta Lake, Airflow, dbt, MLflow, Superset.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-extra-dark.svg">
+    <img src="assets/skills-extra-light.svg" alt="LangGraph, LangChain, Ollama, Apache Spark, Apache Airflow, dbt, MLflow, Apache Superset, Debezium, Delta Lake, ChromaDB, SQL">
+  </picture>
+</p>
+
+Concepts: RAG, ReAct, Text-to-SQL.
 
 ## Education
 
