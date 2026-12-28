@@ -21,10 +21,7 @@ Casablanca, Maroc · Arabe (natif) · Français courant (B2) · English (B2)
 
 ### [MAA — Morocco Administrative Agent](https://github.com/zairi-yassine/AdminIA)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/maa-diagram-dark.svg">
-  <img src="assets/maa-diagram-light.svg" width="100%" alt="Schéma de fonctionnement de MAA : le citoyen pose sa question, l'agent ReAct cherche dans 27 documents officiels, puis remet un plan d'action PDF.">
-</picture>
+![Capture réelle de MAA : logo MAA Maroc Guide, champ de message et raccourcis Choisir mon statut, Créer une SARL AU, Auto-Entrepreneur, Immatriculation CNSS.](assets/maa-screen.svg)
 
 Un agent conversationnel qui guide les citoyens marocains dans leurs démarches administratives — création de SARL, CNSS, OMPIC — et leur remet un plan d'action PDF personnalisé. Derrière, un pattern ReAct et un RAG branché sur 27 documents officiels (ChromaDB), pour que les réponses s'appuient sur des textes réels plutôt que sur l'imagination du modèle. L'architecture est LLM-agnostique : OpenAI, Groq, ou Ollama en 100 % local quand les données citoyennes ne doivent pas quitter la machine.
 
@@ -32,7 +29,7 @@ Python, Chainlit, React · 95 tests unitaires
 
 ### [BAM Financial Analytics & Text-to-SQL](https://github.com/zairi-yassine/bam-finance-ai)
 
-![Capture réelle de BAM Financial AI : une question en français sur le taux de change moyen de l'EUR en 2023, la réponse de l'agent et le bouton pour voir la requête SQL générée.](assets/bam-demo.jpg)
+![Capture réelle de BAM Financial AI : Interrogez la data de Bank Al-Maghrib, exemples taux de change EUR, indicateurs de dette, PIB et test de sécurité.](assets/bam-screen.svg)
 
 Douze rapports PDF de Bank Al-Maghrib et un CSV de 65 000 lignes, transformés en un agent qu'on interroge en langage naturel. Le travail de fond est dans les données : un pipeline ELT sous dbt, un star schema hybride pensé pour que le LLM génère du SQL juste. Et parce qu'un modèle ne doit pas avoir les clés de la base, un SQL Guard bloque toute requête DML ou DDL non autorisée.
 
@@ -40,7 +37,7 @@ Azure, dbt, LangGraph, FastAPI, Next.js, Docker
 
 ### [FraudLens — Détection de fraude en temps réel](https://github.com/zairi-yassine/FraudLens)
 
-![Capture réelle du dashboard Grafana de FraudLens : pics de fraude prédite, flux de transactions et total des fraudes prédites en temps réel.](assets/fraudlens-grafana.jpg)
+![Infographie FraudLens : détection de fraude en temps réel, Kafka au centre, Spark Bronze Silver Gold, modèle ML suivi par MLflow, Superset, Spark Streaming et Grafana.](assets/fraudlens-infographie.svg)
 
 Une plateforme Big Data complète, de l'ingestion au tableau de bord. Kafka et Debezium CDC font entrer les transactions et les clients ; Spark les nettoie en Bronze, Silver puis Gold dans Delta Lake sur MinIO, orchestré par Airflow. Les modèles Random Forest et GBT sont suivis dans MLflow, et le meilleur score chaque transaction en streaming vers PostgreSQL, que Grafana affiche en temps réel pendant que Superset raconte l'histoire en différé.
 

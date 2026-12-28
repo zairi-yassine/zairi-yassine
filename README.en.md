@@ -21,10 +21,7 @@ Casablanca, Morocco · Arabic (native) · French fluent (B2) · English (B2)
 
 ### [MAA — Morocco Administrative Agent](https://github.com/zairi-yassine/AdminIA)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/maa-diagram-dark.svg">
-  <img src="assets/maa-diagram-light.svg" width="100%" alt="Diagram of how MAA works: the citizen asks a question, the ReAct agent searches 27 official documents, then hands over a PDF action plan.">
-</picture>
+![Real screenshot of MAA: MAA Maroc Guide logo, message box and shortcuts for choosing a status, creating a SARL AU, auto-entrepreneur and CNSS registration.](assets/maa-screen.svg)
 
 A conversational agent that guides Moroccan citizens through administrative procedures — SARL company creation, CNSS, OMPIC — and hands them a personalised PDF action plan. Underneath: a ReAct pattern and RAG over 27 official documents (ChromaDB), so answers rest on real texts rather than the model's imagination. The architecture is LLM-agnostic: OpenAI, Groq, or fully local Ollama when citizen data must not leave the machine.
 
@@ -32,7 +29,7 @@ Python, Chainlit, React · 95 unit tests
 
 ### [BAM Financial Analytics & Text-to-SQL](https://github.com/zairi-yassine/bam-finance-ai)
 
-![Real screenshot of BAM Financial AI: a question in French about the average EUR exchange rate in 2023, the agent's answer, and the button to view the generated SQL query.](assets/bam-demo.jpg)
+![Real screenshot of BAM Financial AI: query Bank Al-Maghrib data, with EUR exchange rate, debt indicators, GDP and security test examples.](assets/bam-screen.svg)
 
 Twelve Bank Al-Maghrib PDF reports and a 65,000-row CSV, turned into an agent you can question in natural language. The real work sits in the data: a dbt ELT pipeline and a hybrid star schema shaped so the LLM generates correct SQL. And because a model should not hold the keys to the database, a SQL Guard blocks any unauthorised DML or DDL query.
 
@@ -40,7 +37,7 @@ Azure, dbt, LangGraph, FastAPI, Next.js, Docker
 
 ### [FraudLens — Real-time fraud detection](https://github.com/zairi-yassine/FraudLens)
 
-![Real screenshot of the FraudLens Grafana dashboard: predicted fraud peaks, transaction flow, and total predicted fraud in real time.](assets/fraudlens-grafana.jpg)
+![FraudLens infographic: real-time fraud detection, Kafka at the centre, Spark Bronze Silver Gold, ML model tracked with MLflow, Superset, Spark Streaming and Grafana.](assets/fraudlens-infographie.svg)
 
 A complete Big Data platform, from ingestion to dashboard. Kafka and Debezium CDC bring in transactions and customers; Spark cleans them through Bronze, Silver and Gold in Delta Lake on MinIO, orchestrated by Airflow. Random Forest and GBT models are tracked in MLflow, and the best one scores every transaction in streaming into PostgreSQL, which Grafana shows in real time while Superset tells the story afterwards.
 
