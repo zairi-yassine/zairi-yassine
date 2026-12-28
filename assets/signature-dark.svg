@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Yassine Zairi — ياسين الزايري</title>
+<desc id="desc">Signature : le nom de Yassine Zairi en latin et en arabe, avec la route du citoyen vers le service public.</desc>
+<style>
+  .name { font: 700 64px 'Segoe UI', Arial, Helvetica, sans-serif; fill: #e6edf3; }
+  .arabic { font: 700 58px 'Segoe UI', Tahoma, Arial, sans-serif; fill: #58a6ff; }
+  .sub { font: 400 25px 'Segoe UI', Arial, Helvetica, sans-serif; fill: #9aa7b4; }
+  .station { font: 600 21px 'Segoe UI', Arial, Helvetica, sans-serif; fill: #e6edf3; }
+  .route { stroke: #58a6ff; stroke-width: 4; fill: none; stroke-linecap: round; stroke-dasharray: 2 14; animation: march 1.6s linear infinite; }
+  .dot { fill: #0d1117; stroke: #58a6ff; stroke-width: 4; }
+  .pulse { fill: #3fb950; animation: pulse 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+  .fade { animation: fade 1.2s ease both; }
+  @keyframes march { to { stroke-dashoffset: -16; } }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .route, .pulse, .fade { animation: none; } }
+</style>
+<rect width="1200" height="360" rx="18" fill="#0d1117"/>
+<g class="fade">
+  <text class="name" x="64" y="112">Yassine Zairi</text>
+  <text class="arabic" x="1136" y="112" text-anchor="end">ياسين الزايري</text>
+  <text class="sub" x="64" y="160">Élève ingénieur Data &amp; IA — EMSI Casablanca</text>
+  <text class="sub" x="64" y="196">Agents IA · RAG · Data Engineering · Services publics</text>
+</g>
+<path class="route" d="M 96 292 C 360 238, 520 330, 760 282 S 1030 252, 1104 292"/>
+<circle class="dot" cx="96" cy="292" r="11"/>
+<circle class="dot" cx="600" cy="300" r="11"/>
+<circle class="pulse" cx="1104" cy="292" r="12"/>
+<text class="station" x="96" y="338" text-anchor="middle">Citoyen</text>
+<text class="station" x="600" y="338" text-anchor="middle">Démarche comprise</text>
+<text class="station" x="1104" y="338" text-anchor="middle">Service public</text>
+</svg>
