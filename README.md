@@ -68,12 +68,14 @@ Autre projet : [gestion-locative](https://github.com/zairi-yassine/gestion-locat
 
 ## Compétences
 
-- **Langages** : Python, SQL (T-SQL), TypeScript, JavaScript
-- **IA & LLM** : LangGraph, LangChain, RAG (ChromaDB), ReAct, agents multi-LLM, Text-to-SQL, Ollama, OpenAI API
-- **Data Engineering** : Apache Spark, Kafka, Debezium CDC, Delta Lake, Airflow, dbt, ELT, star schema, pandas
-- **ML & visualisation** : scikit-learn, MLflow, Grafana, Superset
-- **Cloud & DevOps** : Microsoft Azure (Container Apps, ADLS Gen2, Azure SQL), Docker, Git, GitHub Actions
-- **Backend & Frontend** : FastAPI, Django, Next.js, React, Tailwind CSS, PostgreSQL, MySQL, SQLite
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+    <img src="assets/skills-light.svg" alt="Python, TypeScript, JavaScript, Kafka, scikit-learn, Grafana, Azure, Docker, Git, GitHub Actions, FastAPI, Django, Next.js, React, Tailwind CSS, PostgreSQL, MySQL, SQLite">
+  </picture>
+</p>
+
+Et aussi, sans icône dans skill-icons : SQL (T-SQL), LangGraph, LangChain, RAG (ChromaDB), ReAct, Text-to-SQL, Ollama, Apache Spark, Debezium CDC, Delta Lake, Airflow, dbt, MLflow, Superset.
 
 ## Formation
 
